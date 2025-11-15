@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Обо мне</h1>
+    <img src="1.avif" height="100px"><br>
+    <span>Привет! Меня зовут Вероника, и я начинающий веб-разработчик. Недавно начала изучать HTML и уже создаю свои первые сайты.</span><br>
+
+    <h3>Мое образование:</h3>
+    <table>
+        <tr>
+            <td>Год</td>
+            <td>Учебное заведение</td>
+            <td>Специальность</td>
+        </tr>
+        <tr>
+            <td>2018-2022</td>
+            <td>СПбГТИ(ТУ)</td>
+            <td>Логист</td>
+        </tr>
+        <tr>
+            <td>2022</td>
+            <td>Повышение квалификации (АО "БЗ")</td>
+            <td>Закупки товаров и услуг</td>
+        </tr>
+        <tr>
+            <td>2023</td>
+            <td>Повышение квалификации (Учебный центр "МАЭБ")</td>
+            <td>Обеспечение экологической безопасности</td>
+        </tr>
+    </table>
+
+    <h3>Мои навыки:</h3>
+    <ul>
+        <li>Работа с контрагентами</li>
+        <li>Заключение договоров</li>
+        <li>Закупка товаров и услуг</li>
+        <li>Электронный документооборот</li>
+        <li>Работа с ТМЦ</li>
+    </ul>
+
+    <h3>Уровень владения:</h3>
+    <ol>
+        <li>1С - продвинутый</li>
+        <li>Infor - продвинутый</li>
+        <li>СБИС - продвинутый</li>
+        <li>HTML - начальный</li>
+        <li>CSS - планирую изучать</li>
+        <li>JavaScript - планирую изучать</li>
+    </ol>
+
+    <h2>Мои проекты</h2>
+    <h3>Сайт-визитка</h3>
+    <span>Мой первый сайт, созданный на курсах</span><br>
+    <br>
+    <a href="https://nikkisunny.github.io/practice1/">Посмотреть проект</a>
+    <h3>Сайт пиццерии</h3>
+    <span>Учебный проект с формой заказа</span><br>
+    <br>
+    <a href="https://nikkisunny.github.io/Pizza/">Перейти к заказу</a>
+
+    <h2>Форма обратной связи</h2>
+    <form action="#" method="POST">
+        <label for="name">Ваше имя</label><br>
+        <input type="text" name="name" placeholder="Введите ваше имя" id="name"><br>
+        <br>
+
+        <label for="email">Ваш email</label><br>
+        <input type="text" name="email" placeholder="example@mail.com" id="email"><br>
+        <br>
+
+        <label> Тема сообщения: <br>
+             <select name="message">
+            <option value="job">Предложение о работе</option>
+            <option value="question">Задать вопрос</option>
+            <option value="complaint">Оставить жалобу</option>
+        </select>
+        </label><br>
+        <br>
+
+        <label for="comment">Сообщение:</label><br>
+        <textarea name="message" rows="5" id="comment">Напишите ваше сообщение...</textarea><br>
+        <br>
+
+        <input type="checkbox" name="subscribe" value="yes">Хочу получать новости о новых проектах <br>
+        <br>
+
+        <label for="choice">Срочность:</label><br>
+        <input type="radio" name="urgency" value="not urgency" id="choice">Не срочно
+        <input type="radio" name="urgency" value="urgency" id="choice">Срочно<br>
+        <br>
+
+        <input type="submit" value="Отправить сообщение">
+        <button>Очистить форму
+    </form>
+</body>
+</html>
